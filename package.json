@@ -1,0 +1,32 @@
+{
+  "name": "uiarc-angular",
+  "version": "0.1.0",
+  "description": "Angular 22 standalone port of Arc UI (kuratlielia/uiarc) — OKLCH design tokens, critically-damped CSS spring motion, zero external UI dependencies.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "test": "ng test --watch=false"
+  },
+  "dependencies": {
+    "@angular/common": "^22.3.2",
+    "@angular/compiler": "^22.3.2",
+    "@angular/core": "^22.3.2",
+    "@angular/forms": "^22.3.2",
+    "@angular/platform-browser": "^22.3.2",
+    "@angular/router": "^22.3.2",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
+    "@types/node": "^22.15.0",
+    "jsdom": "^28.0.0",
+    "typescript": "~6.0.3",
+    "vitest": "^4.0.8"
+  }
+}
