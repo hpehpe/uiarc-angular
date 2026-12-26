@@ -66,14 +66,33 @@ Upstream reference snapshot: `/Users/petereriksson/Dev/reusable/uiarc` (123 comp
 
 ---
 
-## Wave 2 — High-Value SaaS Operations & Scheduling (Planned: 26)
-Ideal next batch for CaribPay, StaffLog, and Hospitality PMS:
-- [ ] `calendar`, `date-picker`, `date-range-picker`, `time-picker`
-- [ ] `command-palette`, `filter-toolbar`, `multi-select`, `chip-group`
-- [ ] `avatar`, `avatar-group`, `user-menu`, `notification-center`
-- [ ] `inline-edit`, `otp-input`, `phone-input`, `radio-group`, `form-field`
-- [ ] `context-menu`, `hover-card`, `bottom-sheet`, `scroll-area`
-- [ ] `tree-table`, `tree-view`, `timeline`, `usage-meter`, `onboarding-checklist`
+## Wave 2 — High-Value SaaS Operations & Scheduling (Complete: 26 / 26)
+- [x] `calendar` → `ArcCalendarComponent`
+- [x] `date-picker` → `ArcDatePickerComponent`
+- [x] `date-range-picker` → `ArcDateRangePickerComponent`
+- [x] `time-picker` → `ArcTimePickerComponent`
+- [x] `command-palette` → `ArcCommandPaletteComponent`
+- [x] `filter-toolbar` → `ArcFilterToolbarComponent`
+- [x] `multi-select` → `ArcMultiSelectComponent`
+- [x] `chip-group` → `ArcChipGroupComponent`
+- [x] `avatar` → `ArcAvatarComponent`
+- [x] `avatar-group` → `ArcAvatarGroupComponent`
+- [x] `user-menu` → `ArcUserMenuComponent`
+- [x] `notification-center` → `ArcNotificationCenterComponent`
+- [x] `inline-edit` → `ArcInlineEditComponent`
+- [x] `otp-input` → `ArcOtpInputComponent`
+- [x] `phone-input` → `ArcPhoneInputComponent`
+- [x] `radio-group` → `ArcRadioGroupComponent`
+- [x] `form-field` → `ArcFormFieldComponent`
+- [x] `context-menu` → `ArcContextMenuComponent`
+- [x] `hover-card` → `ArcHoverCardComponent`
+- [x] `bottom-sheet` → `ArcBottomSheetComponent`
+- [x] `scroll-area` → `ArcScrollAreaComponent`
+- [x] `tree-table` → `ArcTreeTableComponent`
+- [x] `tree-view` → `ArcTreeViewComponent`
+- [x] `timeline` → `ArcTimelineComponent`
+- [x] `usage-meter` → `ArcUsageMeterComponent`
+- [x] `onboarding-checklist` → `ArcOnboardingChecklistComponent`
 
 ---
 

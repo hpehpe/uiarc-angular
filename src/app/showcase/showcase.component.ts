@@ -57,6 +57,7 @@ import {
   ArcToastService,
   ArcTooltipDirective,
 } from '../arc';
+import { Wave2ShowcaseComponent } from './wave2-showcase.component';
 
 interface PayrollRunRow extends Record<string, unknown> {
   id: string;
@@ -113,6 +114,7 @@ interface PayrollRunRow extends Record<string, unknown> {
     ArcTextareaComponent,
     ArcThemeSwitchComponent,
     ArcTooltipDirective,
+    Wave2ShowcaseComponent,
   ],
   template: `
     <div class="shell">
@@ -122,7 +124,7 @@ interface PayrollRunRow extends Record<string, unknown> {
             <span class="brand-mark" aria-hidden="true"></span>
             <div>
               <span class="brand-name">Arc UI</span>
-              <span class="brand-sub">Angular 22 · Wave 1 (43 components)</span>
+              <span class="brand-sub">Angular 22 · Waves 1 &amp; 2 (69 components)</span>
             </div>
           </div>
 
@@ -532,6 +534,10 @@ interface PayrollRunRow extends Record<string, unknown> {
             </div>
           </section>
         }
+
+        @if (showSection('wave2')) {
+          <arc-wave2-showcase />
+        }
       </main>
     </div>
 
@@ -762,12 +768,13 @@ export class ShowcaseComponent {
   ];
 
   readonly categoryTabs: ReadonlyArray<ArcTabItem> = [
-    { id: 'all', label: 'All (43)' },
+    { id: 'all', label: 'All (69)' },
     { id: 'actions', label: 'Actions (6)' },
     { id: 'inputs', label: 'Inputs (15)' },
     { id: 'disclosure', label: 'Disclosure (8)' },
     { id: 'feedback', label: 'Feedback (5)' },
     { id: 'data', label: 'Data & Charts (9)' },
+    { id: 'wave2', label: 'Wave 2 Ops (26)' },
   ];
 
   readonly viewOptions: ReadonlyArray<ArcSegmentOption> = [

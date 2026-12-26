@@ -32,7 +32,7 @@ export {
 } from './actions/dropdown-menu.component';
 export { ArcThemeSwitchComponent } from './actions/theme-switch.component';
 
-// Inputs (15)
+// Inputs & Forms (23)
 export { ArcInputComponent } from './inputs/input.component';
 export { ArcTextareaComponent } from './inputs/textarea.component';
 export { ArcPasswordFieldComponent } from './inputs/password-field.component';
@@ -54,8 +54,44 @@ export {
 export { ArcSliderComponent } from './inputs/slider.component';
 export { ArcTagInputComponent } from './inputs/tag-input.component';
 export { ArcFileDropzoneComponent } from './inputs/file-dropzone.component';
+export {
+  ArcFilterToolbarComponent,
+  type ArcFilterFacet,
+} from './inputs/filter-toolbar.component';
+export { ArcMultiSelectComponent } from './inputs/multi-select.component';
+export {
+  ArcChipGroupComponent,
+  type ArcChipOption,
+} from './inputs/chip-group.component';
+export { ArcInlineEditComponent } from './inputs/inline-edit.component';
+export { ArcOtpInputComponent } from './inputs/otp-input.component';
+export {
+  ArcPhoneInputComponent,
+  type ArcDialCountry,
+} from './inputs/phone-input.component';
+export {
+  ArcRadioGroupComponent,
+  type ArcRadioOption,
+} from './inputs/radio-group.component';
+export { ArcFormFieldComponent } from './inputs/form-field.component';
 
-// Disclosure & Overlays (8)
+// Date & Time (4)
+export {
+  ArcCalendarComponent,
+  parseIsoDate,
+  toIsoDate,
+  type ArcCalendarCell,
+  type ArcDateMatcher,
+} from './datetime/calendar.component';
+export { ArcDatePickerComponent } from './datetime/date-picker.component';
+export {
+  ArcDateRangePickerComponent,
+  type ArcDateRange,
+  type ArcDateRangePreset,
+} from './datetime/date-range-picker.component';
+export { ArcTimePickerComponent } from './datetime/time-picker.component';
+
+// Disclosure & Overlays (13)
 export { ArcTabsComponent, type ArcTabItem } from './disclosure/tabs.component';
 export {
   ArcAccordionComponent,
@@ -70,6 +106,29 @@ export {
   type ArcBreadcrumbItem,
 } from './disclosure/breadcrumb.component';
 export { ArcPaginationComponent } from './disclosure/pagination.component';
+export {
+  ArcCommandPaletteComponent,
+  type ArcCommandItem,
+} from './disclosure/command-palette.component';
+export { ArcContextMenuComponent } from './disclosure/context-menu.component';
+export { ArcHoverCardComponent } from './disclosure/hover-card.component';
+export { ArcBottomSheetComponent } from './disclosure/bottom-sheet.component';
+export { ArcScrollAreaComponent } from './disclosure/scroll-area.component';
+
+// Identity & Notifications (4)
+export {
+  ArcAvatarComponent,
+  type ArcAvatarSize,
+} from './identity/avatar.component';
+export {
+  ArcAvatarGroupComponent,
+  type ArcAvatarItem,
+} from './identity/avatar-group.component';
+export { ArcUserMenuComponent } from './identity/user-menu.component';
+export {
+  ArcNotificationCenterComponent,
+  type ArcNotificationItem,
+} from './identity/notification-center.component';
 
 // Feedback (5 + service)
 export { ArcAlertComponent, type ArcAlertTone } from './feedback/alert.component';
@@ -83,7 +142,7 @@ export { ArcProgressComponent } from './feedback/progress.component';
 export { ArcSkeletonComponent } from './feedback/skeleton.component';
 export { ArcStepperComponent, type ArcStepItem } from './feedback/stepper.component';
 
-// Data & Charts (9)
+// Data, Hierarchy & Operations (14)
 export {
   ArcBadgeComponent,
   type ArcBadgeTone,
@@ -110,3 +169,24 @@ export {
   ArcDonutChartComponent,
   type ArcDonutDatum,
 } from './data/donut-chart.component';
+export {
+  ArcTreeViewComponent,
+  type ArcTreeNode,
+} from './data/tree-view.component';
+export {
+  ArcTreeTableComponent,
+  type ArcTreeTableColumn,
+  type ArcTreeTableNode,
+} from './data/tree-table.component';
+export {
+  ArcTimelineComponent,
+  type ArcTimelineEvent,
+} from './data/timeline.component';
+export {
+  ArcUsageMeterComponent,
+  type ArcUsageSegment,
+} from './data/usage-meter.component';
+export {
+  ArcOnboardingChecklistComponent,
+  type ArcOnboardingStep,
+} from './data/onboarding-checklist.component';
