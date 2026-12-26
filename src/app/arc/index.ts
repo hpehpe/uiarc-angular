@@ -267,3 +267,56 @@ export { ArcExpandableTextComponent } from './layout/expandable-text.component';
 export { ArcExpandingSearchComponent } from './layout/expanding-search.component';
 export { ArcKbdComponent } from './layout/kbd.component';
 export { ArcShortcutRecorderComponent } from './layout/shortcut-recorder.component';
+
+// Wave 4 — Motion Typography (9)
+export { ArcAnimatedCounterComponent } from './motion/animated-counter.component';
+export { ArcCountdownComponent } from './motion/countdown.component';
+export {
+  ArcIconMorphComponent,
+  type ArcMorphIconPair,
+} from './motion/icon-morph.component';
+export { ArcInViewTitleComponent } from './motion/in-view-title.component';
+export { ArcSlotTextComponent } from './motion/slot-text.component';
+export { ArcTextMorphComponent } from './motion/text-morph.component';
+export { ArcTextRevealComponent } from './motion/text-reveal.component';
+export { ArcTextShimmerComponent } from './motion/text-shimmer.component';
+export { ArcWaveTextComponent } from './motion/wave-text.component';
+
+// Wave 4 — Collaboration & Content (7)
+export {
+  ArcChatThreadComponent,
+  type ArcChatMessage,
+} from './content/chat-thread.component';
+export {
+  ArcMentionInputComponent,
+  type ArcMentionCandidate,
+} from './content/mention-input.component';
+export {
+  ArcReactionsComponent,
+  type ArcReactionItem,
+} from './content/reactions.component';
+export { ArcRichTextEditorComponent } from './content/rich-text-editor.component';
+export { ArcSignaturePadComponent } from './content/signature-pad.component';
+export { ArcCodeBlockComponent } from './content/code-block.component';
+export { ArcJsonViewerComponent } from './content/json-viewer.component';
+
+// Wave 4 — Media, Pricing & Banners (6)
+export { ArcAnnouncementBarComponent } from './media/announcement-bar.component';
+export {
+  ArcCardStackComponent,
+  type ArcStackCard,
+} from './media/card-stack.component';
+export {
+  ArcCarouselComponent,
+  type ArcCarouselSlide,
+} from './media/carousel.component';
+export {
+  ArcCookieConsentComponent,
+  type ArcCookiePreferences,
+} from './media/cookie-consent.component';
+export { ArcImageCompareComponent } from './media/image-compare.component';
+export {
+  ArcPlanMatrixComponent,
+  type ArcPlanFeatureRow,
+  type ArcPlanTier,
+} from './media/plan-matrix.component';

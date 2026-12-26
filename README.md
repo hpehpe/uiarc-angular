@@ -8,7 +8,7 @@ An idiomatic **Angular 22 standalone** port of [Arc UI v2](https://github.com/ku
 - **Zero external UI or icon runtime dependencies**: pure Angular 22 standalone components with inline SVGs.
 - **Modern Angular signal APIs**: `input()`, `output()`, `model()`, `signal()`, `computed()`, and `ControlValueAccessor` on form controls so every input works with both signal bindings and Angular Reactive Forms.
 - **SSR-safe**: `ArcThemeService`, tooltips, and keyboard/document listeners guard browser APIs with `isPlatformBrowser`.
-- **Waves 1–3 ship 100 standalone components** (Core SaaS Pack + Ops & Scheduling + Advanced Data Viz & Rich Controls) plus a live interactive showcase. See [PORTING_ROADMAP.md](./PORTING_ROADMAP.md) for Wave 4 & page blocks.
+- **Full Component Parity (Waves 1–4): 122 standalone Angular 22 components** covering all 123 upstream React primitives plus a live interactive showcase. See [PORTING_ROADMAP.md](./PORTING_ROADMAP.md) for the complete inventory and optional page blocks.
 
 ## Run the Interactive Showcase
 
@@ -17,7 +17,7 @@ npm install
 npm start
 ```
 
-Open `http://localhost:4200` to browse all 100 components and toggle light/dark mode, accent presets, and density live.
+Open `http://localhost:4200` to browse all 122 components and toggle light/dark mode, accent presets, and density live.
 
 ## Run Tests & Production Build
 

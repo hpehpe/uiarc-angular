@@ -103,10 +103,12 @@ Upstream reference snapshot: `/Users/petereriksson/Dev/reusable/uiarc` (123 comp
 
 ---
 
-## Wave 4 — Editorial, Marketing, Chat & Specialty Primitives (Planned: 23)
-- [ ] Motion typography: `animated-counter`, `countdown`, `icon-morph`, `in-view-title`, `slot-text`, `text-morph`, `text-reveal`, `text-shimmer`, `wave-text`
-- [ ] Collaboration & content: `chat-thread`, `mention-input`, `reactions`, `rich-text-editor`, `signature-pad`, `code-block`, `json-viewer`
-- [ ] Media & banners: `announcement-bar`, `card-stack`, `carousel`, `cookie-consent`, `image-compare`, `plan-matrix`
+## Wave 4 — Editorial, Marketing, Chat & Specialty Primitives (Complete: 22 / 22)
+- [x] Motion typography (9): `animated-counter`, `countdown`, `icon-morph`, `in-view-title`, `slot-text`, `text-morph`, `text-reveal`, `text-shimmer`, `wave-text`
+- [x] Collaboration & content (7): `chat-thread`, `mention-input`, `reactions`, `rich-text-editor`, `signature-pad`, `code-block`, `json-viewer`
+- [x] Media, pricing & banners (6): `announcement-bar`, `card-stack`, `carousel`, `cookie-consent`, `image-compare`, `plan-matrix`
+
+> **Component Registry Parity:** **122 standalone Angular 22 component files covering 100% of all 123 upstream React components** (`password-strength` integrated into `ArcPasswordFieldComponent`, `toast` + `toast-stack` integrated into `ArcToastService` + `ArcToastStackComponent`).
 
 ---
 
