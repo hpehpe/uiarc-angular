@@ -320,3 +320,27 @@ export {
   type ArcPlanFeatureRow,
   type ArcPlanTier,
 } from './media/plan-matrix.component';
+
+// High-Reuse Page Blocks (7)
+export { ArcPageHeaderBlockComponent } from './blocks/page-header.component';
+export {
+  ArcStatsBandBlockComponent,
+  type ArcStatBandItem,
+} from './blocks/stats-band.component';
+export {
+  ArcComparisonTableBlockComponent,
+  type ArcComparisonColumn,
+  type ArcComparisonRow,
+} from './blocks/comparison-table.component';
+export { ArcFaqSectionBlockComponent } from './blocks/faq-section.component';
+export { ArcCtaSectionBlockComponent } from './blocks/cta-section.component';
+export {
+  ArcContactSectionBlockComponent,
+  type ArcContactDetail,
+  type ArcContactSubmission,
+} from './blocks/contact-section.component';
+export {
+  ArcSiteFooterBlockComponent,
+  type ArcFooterColumn,
+  type ArcFooterLink,
+} from './blocks/site-footer.component';

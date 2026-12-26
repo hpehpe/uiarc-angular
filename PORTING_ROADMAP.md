@@ -112,7 +112,12 @@ Upstream reference snapshot: `/Users/petereriksson/Dev/reusable/uiarc` (123 comp
 
 ---
 
-## Page Blocks (Planned: 12)
-- [ ] `page-header`, `stats-band`, `comparison-table`, `plan-comparison`
-- [ ] `login-centered`, `signup-form`, `empty-states`
-- [ ] `faq-section`, `cta-section`, `contact-section`, `logo-marquee`, `site-footer`
+## Page Blocks (7 High-Reuse Blocks Complete; 5 Intentionally Skipped)
+- [x] `page-header` → `ArcPageHeaderBlockComponent`
+- [x] `stats-band` → `ArcStatsBandBlockComponent`
+- [x] `comparison-table` → `ArcComparisonTableBlockComponent`
+- [x] `faq-section` → `ArcFaqSectionBlockComponent`
+- [x] `cta-section` → `ArcCtaSectionBlockComponent`
+- [x] `contact-section` → `ArcContactSectionBlockComponent`
+- [x] `site-footer` → `ArcSiteFooterBlockComponent`
+- [ ] Skipped as redundant with WorkOS / existing components: `login-centered`, `signup-form`, `plan-comparison` (covered by `ArcPlanMatrixComponent`), `empty-states` (covered by `ArcEmptyStateComponent`), `logo-marquee`
