@@ -58,6 +58,7 @@ import {
   ArcTooltipDirective,
 } from '../arc';
 import { Wave2ShowcaseComponent } from './wave2-showcase.component';
+import { Wave3ShowcaseComponent } from './wave3-showcase.component';
 
 interface PayrollRunRow extends Record<string, unknown> {
   id: string;
@@ -115,6 +116,7 @@ interface PayrollRunRow extends Record<string, unknown> {
     ArcThemeSwitchComponent,
     ArcTooltipDirective,
     Wave2ShowcaseComponent,
+    Wave3ShowcaseComponent,
   ],
   template: `
     <div class="shell">
@@ -124,7 +126,7 @@ interface PayrollRunRow extends Record<string, unknown> {
             <span class="brand-mark" aria-hidden="true"></span>
             <div>
               <span class="brand-name">Arc UI</span>
-              <span class="brand-sub">Angular 22 · Waves 1 &amp; 2 (69 components)</span>
+              <span class="brand-sub">Angular 22 · Waves 1–3 (100 components)</span>
             </div>
           </div>
 
@@ -538,6 +540,10 @@ interface PayrollRunRow extends Record<string, unknown> {
         @if (showSection('wave2')) {
           <arc-wave2-showcase />
         }
+
+        @if (showSection('wave3')) {
+          <arc-wave3-showcase />
+        }
       </main>
     </div>
 
@@ -768,13 +774,14 @@ export class ShowcaseComponent {
   ];
 
   readonly categoryTabs: ReadonlyArray<ArcTabItem> = [
-    { id: 'all', label: 'All (69)' },
+    { id: 'all', label: 'All (100)' },
     { id: 'actions', label: 'Actions (6)' },
     { id: 'inputs', label: 'Inputs (15)' },
     { id: 'disclosure', label: 'Disclosure (8)' },
     { id: 'feedback', label: 'Feedback (5)' },
     { id: 'data', label: 'Data & Charts (9)' },
     { id: 'wave2', label: 'Wave 2 Ops (26)' },
+    { id: 'wave3', label: 'Wave 3 Viz & Rich (31)' },
   ];
 
   readonly viewOptions: ReadonlyArray<ArcSegmentOption> = [

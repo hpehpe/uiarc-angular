@@ -190,3 +190,80 @@ export {
   ArcOnboardingChecklistComponent,
   type ArcOnboardingStep,
 } from './data/onboarding-checklist.component';
+
+// Wave 3 — Advanced Charts (9)
+export {
+  ArcLineChartComponent,
+  type ArcLineSeries,
+} from './charts/line-chart.component';
+export {
+  ArcBrushChartComponent,
+  type ArcBrushPoint,
+  type ArcBrushWindow,
+} from './charts/brush-chart.component';
+export {
+  ArcActivityHeatmapComponent,
+  type ArcHeatmapDay,
+} from './charts/activity-heatmap.component';
+export { ArcGaugeComponent } from './charts/gauge.component';
+export {
+  ArcRidgelineComponent,
+  type ArcRidgelineRow,
+} from './charts/ridgeline.component';
+export {
+  ArcSlopeChartComponent,
+  type ArcSlopeItem,
+} from './charts/slope-chart.component';
+export {
+  ArcStreamgraphComponent,
+  type ArcStreamSeries,
+} from './charts/streamgraph.component';
+export {
+  ArcTreemapComponent,
+  type ArcTreemapItem,
+} from './charts/treemap.component';
+export {
+  ArcWaffleChartComponent,
+  type ArcWaffleSegment,
+} from './charts/waffle-chart.component';
+
+// Wave 3 — Rich Actions & Sliders (14)
+export {
+  ArcActionButtonComponent,
+  type ArcActionState,
+} from './actions/action-button.component';
+export { ArcActionSwapComponent } from './actions/action-swap.component';
+export { ArcButtonGroupComponent } from './actions/button-group.component';
+export { ArcFloatingButtonGroupComponent } from './actions/floating-button-group.component';
+export { ArcHoldToConfirmComponent } from './actions/hold-to-confirm.component';
+export { ArcSplitButtonComponent } from './actions/split-button.component';
+export {
+  ArcToggleGroupComponent,
+  type ArcToggleOption,
+} from './actions/toggle-group.component';
+export { ArcMorphSelectComponent } from './inputs/morph-select.component';
+export { ArcElasticSliderComponent } from './inputs/elastic-slider.component';
+export {
+  ArcRangeHistogramSliderComponent,
+  type ArcNumericRange,
+} from './inputs/range-histogram-slider.component';
+export { ArcRulerSliderComponent } from './inputs/ruler-slider.component';
+export { ArcScrubInputComponent } from './inputs/scrub-input.component';
+export { ArcColorPickerComponent } from './inputs/color-picker.component';
+export { ArcRatingComponent } from './inputs/rating.component';
+
+// Wave 3 — Layout & Utilities (8)
+export { ArcResizablePanelsComponent } from './layout/resizable-panels.component';
+export {
+  ArcReorderableListComponent,
+  type ArcReorderItem,
+} from './layout/reorderable-list.component';
+export {
+  ArcSwipeActionsComponent,
+  type ArcSwipeAction,
+} from './layout/swipe-actions.component';
+export { ArcExpandableCardComponent } from './layout/expandable-card.component';
+export { ArcExpandableTextComponent } from './layout/expandable-text.component';
+export { ArcExpandingSearchComponent } from './layout/expanding-search.component';
+export { ArcKbdComponent } from './layout/kbd.component';
+export { ArcShortcutRecorderComponent } from './layout/shortcut-recorder.component';

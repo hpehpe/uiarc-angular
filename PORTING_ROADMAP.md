@@ -96,10 +96,10 @@ Upstream reference snapshot: `/Users/petereriksson/Dev/reusable/uiarc` (123 comp
 
 ---
 
-## Wave 3 — Advanced Data Visualization & Rich Interactions (Planned: 30)
-- [ ] Charts: `line-chart`, `brush-chart`, `activity-heatmap`, `gauge`, `ridgeline`, `slope-chart`, `streamgraph`, `treemap`, `waffle-chart`
-- [ ] Controls & Actions: `action-button`, `action-swap`, `button-group`, `floating-button-group`, `hold-to-confirm`, `split-button`, `toggle-group`, `morph-select`, `elastic-slider`, `range-histogram-slider`, `ruler-slider`, `scrub-input`, `color-picker`, `rating`
-- [ ] Layout & Utilities: `resizable-panels`, `reorderable-list`, `swipe-actions`, `expandable-card`, `expandable-text`, `expanding-search`, `kbd`, `shortcut-recorder`
+## Wave 3 — Advanced Data Visualization & Rich Interactions (Complete: 31 / 31)
+- [x] Charts (9): `line-chart`, `brush-chart`, `activity-heatmap`, `gauge`, `ridgeline`, `slope-chart`, `streamgraph`, `treemap`, `waffle-chart`
+- [x] Controls & Actions (14): `action-button`, `action-swap`, `button-group`, `floating-button-group`, `hold-to-confirm`, `split-button`, `toggle-group`, `morph-select`, `elastic-slider`, `range-histogram-slider`, `ruler-slider`, `scrub-input`, `color-picker`, `rating`
+- [x] Layout & Utilities (8): `resizable-panels`, `reorderable-list`, `swipe-actions`, `expandable-card`, `expandable-text`, `expanding-search`, `kbd`, `shortcut-recorder`
 
 ---
 
